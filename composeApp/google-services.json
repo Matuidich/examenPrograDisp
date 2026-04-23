@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "261500424642",
+    "firebase_url": "https://mobile-77b88-default-rtdb.firebaseio.com",
+    "project_id": "mobile-77b88",
+    "storage_bucket": "mobile-77b88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261500424642:android:2ae6f0553da745f6f8065b",
+        "android_client_info": {
+          "package_name": "com.ucb.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSI-ZLzxsdApZNWJydvpGdWm35TWkG5RE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
